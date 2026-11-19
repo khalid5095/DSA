@@ -1,4 +1,4 @@
-package Sorting;
+package SortingAndSearching;
 
 public class CheckSorted {
     public static void checkSorted(int[] nums) {

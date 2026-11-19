@@ -28,7 +28,7 @@ public class TwoSum {
         return new int[]{-1,-1};
     }
     public static void main(String[] args) {
-        int [] arr={7,11,12,5,55};
+        int [] arr={7,11,12,4,5,55};
         int target=9;
         System.out.println(Arrays.toString(twoSUM(arr,target)));
         System.out.println(Arrays.toString(twosum(arr,target)));

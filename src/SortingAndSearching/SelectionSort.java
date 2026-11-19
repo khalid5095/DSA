@@ -1,4 +1,4 @@
-package Sorting;
+package SortingAndSearching;
 
 
 import java.util.Arrays;
@@ -10,13 +10,14 @@ public class SelectionSort {
         nums[j] = temp;
     }
     static void selectionSort(int[] nums) {
-        for (int i = 0; i < nums.length-1; i++) {
-            int min=i;
-            for(int j=i+1;j<nums.length;j++){
-                if(nums[min]>nums[j])
-                    min=j;
+        for (int i = 0; i < nums.length; i++) {
+            int minIndex=i;
+            for (int j = i+1; j <nums.length-1 ; j++) {
+                if (nums[minIndex] > nums[j]) {
+                    minIndex = j;
+                }
             }
-            swap(nums,min,i);
+                swap(nums,minIndex,i);
         }
     }
     static void selectionSort1(int[] nums) {
@@ -35,9 +36,9 @@ public class SelectionSort {
     }
 
     public static void main(String[] args) {
-        int [] nums={12,4,6,1,2,7};
+        int [] nums={4,5,1,3,2};
         //selectionSort(nums);
-        selectionSort1(nums);
+        selectionSort(nums);
         System.out.println(Arrays.toString(nums));
     }
 }

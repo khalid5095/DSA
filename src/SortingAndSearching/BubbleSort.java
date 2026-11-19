@@ -1,4 +1,4 @@
-package Sorting;
+package SortingAndSearching;
 
 public class BubbleSort {
     public static void swap(int[] nums, int first, int second) {
@@ -7,10 +7,10 @@ public class BubbleSort {
         nums[second] = temp;
     }
     static void bubbleSort(int[] nums) {
-        for (int i = 0; i < nums.length; i++) {
+        for (int i = 0; i < nums.length-1; i++) {
             for (int j = 0; j < nums.length-1-i; j++) {
-                if (nums[j] > nums[j+1]) {
-                    swap(nums, j, j+1);
+                if (nums[j]>nums[j+1]){
+                    swap(nums,j,j+1);
                 }
             }
         }
