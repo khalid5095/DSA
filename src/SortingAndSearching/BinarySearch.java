@@ -35,9 +35,9 @@ public class BinarySearch {
         return -1;
     }
     public static void main(String[] args) {
-        int[] nums={4,6,1,8,9};
-        int taget=1;
+        int[] nums={4,5,6,7,0,1,2};
+        int taget=0;
         System.out.println(search(nums,taget));
-        System.out.println(binarySearch(nums,taget,0,nums.length-1));
+       // System.out.println(binarySearch(nums,taget,0,nums.length-1));
     }
 }

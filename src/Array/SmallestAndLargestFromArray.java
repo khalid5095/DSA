@@ -1,19 +1,27 @@
 package Array;
 
 public class SmallestAndLargestFromArray {
-    public static void main(String[] args) {
-        int largest=Integer.MIN_VALUE;
+    static void smallAndLargest(int [] arr){
         int smallest=Integer.MAX_VALUE;
-    int[] nums={12,15,2,77,8,5};
-        for (int i:nums){
-        if (i>largest) {
-            largest = i;
+        int largest=Integer.MIN_VALUE;
+        if (arr==null || arr.length==0){
+            System.out.println("Array is empty..");
+            return;
         }
-        else if (i<smallest) {
-            smallest = i;
+        for (int i : arr) {
+            if (i>largest){
+                largest=i;
+            }
+            if (i<smallest){
+                smallest=i;
+            }
         }
+        System.out.println("Smallest number: "+smallest);
+        System.out.println("Largest number: "+largest);
     }
-        System.out.println("Largest: "+largest);
-        System.out.println("Smallest: "+smallest);
-}
+    public static void main(String[] args) {
+        int [] arr={12,3,15,56,84};
+        //int [] arr= {};
+        smallAndLargest(arr);
+    }
 }
